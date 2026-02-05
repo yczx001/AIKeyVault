@@ -1,0 +1,14 @@
+{
+  "name": "aikeyvault",
+  "version": "1.0.0",
+  "description": "AIKeyVault - 统一管理多家AI服务商的API Key",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "node server/server.js",
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

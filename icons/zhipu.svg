@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Zhipu AI - Blue brain/neural network -->
+  <rect width="48" height="48" rx="10" fill="#3D5AFE"/>
+  <circle cx="24" cy="20" r="6" fill="white"/>
+  <circle cx="16" cy="32" r="4" fill="white"/>
+  <circle cx="32" cy="32" r="4" fill="white"/>
+  <line x1="24" y1="26" x2="16" y2="28" stroke="white" stroke-width="2"/>
+  <line x1="24" y1="26" x2="32" y2="28" stroke="white" stroke-width="2"/>
+  <line x1="16" y1="32" x2="32" y2="32" stroke="white" stroke-width="2"/>
+</svg>

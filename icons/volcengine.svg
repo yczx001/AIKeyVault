@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Volcengine/Huoshan - Red volcano/flame -->
+  <rect width="48" height="48" rx="10" fill="#FF4500"/>
+  <path d="M24 10 L16 28 L20 28 L18 38 L32 24 L26 24 L30 14 Z" fill="white"/>
+</svg>

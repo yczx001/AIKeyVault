@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- OpenAI - Official hexagon/flower logo -->
+  <rect width="48" height="48" rx="10" fill="#000000"/>
+  <g transform="translate(24,24)">
+    <!-- Hexagonal flower pattern -->
+    <path d="M0,-12 L10.4,-6 L10.4,6 L0,12 L-10.4,6 L-10.4,-6 Z" fill="none" stroke="white" stroke-width="2"/>
+    <circle cx="0" cy="-8" r="2.5" fill="white"/>
+    <circle cx="7" cy="-4" r="2.5" fill="white"/>
+    <circle cx="7" cy="4" r="2.5" fill="white"/>
+    <circle cx="0" cy="8" r="2.5" fill="white"/>
+    <circle cx="-7" cy="4" r="2.5" fill="white"/>
+    <circle cx="-7" cy="-4" r="2.5" fill="white"/>
+  </g>
+</svg>

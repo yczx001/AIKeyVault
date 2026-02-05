@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- DeepSeek - Blue whale theme -->
+  <defs>
+    <linearGradient id="ds-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4D6BFE"/>
+      <stop offset="100%" style="stop-color:#536DFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="10" fill="url(#ds-grad)"/>
+  <!-- Whale silhouette -->
+  <ellipse cx="24" cy="24" rx="14" ry="10" fill="white" opacity="0.95"/>
+  <circle cx="18" cy="22" r="2" fill="#4D6BFE"/>
+  <path d="M32 20 Q38 16 36 24 Q38 32 32 28" fill="white" opacity="0.95"/>
+  <path d="M12 26 Q8 28 10 24 Q8 20 12 22" fill="white" opacity="0.95"/>
+</svg>

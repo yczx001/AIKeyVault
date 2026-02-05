@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Moonshot/Kimi - Moon crescent theme -->
+  <rect width="48" height="48" rx="10" fill="#000000"/>
+  <defs>
+    <linearGradient id="moon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="14" fill="url(#moon-grad)"/>
+  <circle cx="30" cy="20" r="10" fill="#000000"/>
+</svg>

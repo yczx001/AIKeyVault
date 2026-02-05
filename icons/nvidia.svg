@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- NVIDIA - Green with eye/swoosh -->
+  <rect width="48" height="48" rx="10" fill="#76B900"/>
+  <path d="M12 24 Q12 16 24 16 Q36 16 36 24 Q36 32 24 32 Q12 32 12 24" fill="none" stroke="white" stroke-width="3"/>
+  <ellipse cx="24" cy="24" rx="8" ry="5" fill="white"/>
+  <ellipse cx="24" cy="24" rx="4" ry="2.5" fill="#76B900"/>
+</svg>
