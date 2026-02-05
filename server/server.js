@@ -75,11 +75,16 @@ app.post('/api/keys', (req, res) => {
  */
 app.get('/api/balance/:provider', async (req, res) => {
     const { provider } = req.params;
+    const providedKey = req.headers['x-api-key'];
 
     try {
-        // 读取API Key
-        const keys = JSON.parse(fs.readFileSync(KEYS_FILE, 'utf-8'));
-        const apiKey = keys[provider];
+        let apiKey = providedKey;
+
+        // 如果没提供key，尝试从本地文件读取
+        if (!apiKey) {
+            const keys = JSON.parse(fs.readFileSync(KEYS_FILE, 'utf-8'));
+            apiKey = keys[provider];
+        }
 
         if (!apiKey) {
             return res.status(400).json({ error: '未配置API Key' });

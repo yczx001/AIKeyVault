@@ -149,9 +149,67 @@ async function initApp() {
     // 加载保存的Keys
     await loadKeys();
 
+    // 初始化存储模式设置
+    initStorageModeSettings();
+
     // 渲染界面
     renderProvidersGrid();
     renderKeysForm();
+}
+
+/**
+ * 初始化存储模式设置
+ */
+function initStorageModeSettings() {
+    const currentMode = ApiService.getStorageMode();
+    const radio = document.querySelector(`input[name="storageMode"][value="${currentMode}"]`);
+    if (radio) radio.checked = true;
+
+    // 绑定切换事件
+    document.querySelectorAll('input[name="storageMode"]').forEach(input => {
+        input.addEventListener('change', handleStorageModeChange);
+    });
+}
+
+/**
+ * 处理存储模式切换
+ */
+async function handleStorageModeChange(e) {
+    const newMode = e.target.value;
+    const oldMode = ApiService.getStorageMode();
+
+    if (newMode === oldMode) return;
+
+    // 可以在这里询问用户是否迁移数据
+    if (confirm(`确认切换到"${newMode === 'server' ? '服务器' : '本地'}"存储模式吗？\n\n点击"确定"将把当前 Key 复制到新位置。\n点击"取消"仅切换模式但不迁移数据。`)) {
+        try {
+            // 获取旧模式下的 Keys
+            // 注意：此时 ApiService.getStorageMode() 仍然是 oldMode (因为我们还没调用 setStorageMode)
+            // 实际上 ApiService.getKeys() 会读取 getStorageMode(), 所以我们需要先读出来
+            const currentKeys = await ApiService.getKeys();
+
+            // 切换模式
+            ApiService.setStorageMode(newMode);
+
+            // 保存到新位置
+            await ApiService.saveKeys(currentKeys);
+
+            showToast('存储模式已切换，数据已迁移', 'success');
+        } catch (error) {
+            console.error('迁移失败', error);
+            showToast('迁移部分失败，请检查控制台', 'error');
+            // 恢复模式？或者不仅仅是提示
+        }
+    } else {
+        // 仅切换模式
+        ApiService.setStorageMode(newMode);
+        showToast('存储模式已切换', 'success');
+    }
+
+    // 重新加载 Keys 并刷新界面
+    await loadKeys();
+    renderKeysForm();
+    renderProvidersGrid();
 }
 
 /**
