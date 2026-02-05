@@ -3,7 +3,7 @@
  * 处理与后端服务器的通信
  */
 
-const API_BASE = 'http://localhost:3000/api';
+const API_BASE = '/api';
 
 const API_STORAGE_KEYS = {
     MODE: 'aikeyvault-storage-mode', // 'server' | 'local'
